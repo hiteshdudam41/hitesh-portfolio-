@@ -3,87 +3,161 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Hitesh Dudam - Application Support Engineer portfolio">
+  <meta name="description" content="Hitesh Dudam — Application Support Engineer with 4+ years of L1/L2 production support experience.">
+  <meta name="theme-color" content="#08172d">
   <title>Hitesh Dudam | Application Support Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <nav class="nav">
-      <a class="brand" href="#">HD<span>.</span></a>
-      <a class="contact-link" href="#contact">Contact me</a>
-    </nav>
-    <div class="hero-layout">
-      <div class="hero-content">
-      <p class="eyebrow">APPLICATION SUPPORT ENGINEER</p>
-      <h1>Hi, I'm <span>Hitesh Dudam</span></h1>
-      <p class="intro">Application Support Engineer with 4+ years of experience in L1/L2 production support for Oracle FLEXCUBE, foreign exchange and banking transactions, incident management, and application performance monitoring.</p>
-      <div class="actions">
-        <a class="button primary" href="#contact">Get in touch</a>
-        <a class="button secondary" href="Hitesh-Dudam-Resume.pdf" download>Download Resume</a>
+  <header class="hero" id="home">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">HD<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Contact me</a>
       </div>
+    </nav>
+
+    <div class="hero-layout container">
+      <div class="hero-content">
+        <p class="eyebrow">APPLICATION SUPPORT ENGINEER</p>
+        <h1>Hi, I'm <span>Hitesh Dudam</span></h1>
+        <p class="intro">Application Support Engineer with 4+ years of experience in L1/L2 production support for Oracle FLEXCUBE, foreign exchange and banking transactions, incident management, and application performance monitoring.</p>
+        <div class="actions">
+          <a class="button primary" href="#contact">Get in touch</a>
+          <a class="button secondary" href="Hitesh-Dudam-Resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>4+ Years</strong><small>Support experience</small></div>
+          <div><strong>L1 / L2</strong><small>Production support</small></div>
+          <div><strong>Banking &amp; FX</strong><small>Application domain</small></div>
+        </div>
       </div>
       <div class="profile-photo-wrap">
-        <img class="profile-photo" src="profile-photo.jpg" alt="Hitesh Dudam wearing a navy suit and white shirt">
+        <div class="photo-glow"></div>
+        <img class="profile-photo" src="profile-photo.jpg" alt="Professional portrait of Hitesh Dudam">
       </div>
     </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll to About section">↓</a>
   </header>
 
   <main>
-    <section id="about" class="section">
-      <p class="eyebrow">ABOUT ME</p>
-      <h2>Reliable application support. Clear communication. Faster resolution.</h2>
-      <p>I am a B.Sc. Computer Science graduate from Mumbai University with 4+ years of experience providing L1/L2 production support for Oracle FLEXCUBE, a core foreign exchange and banking application. My work includes incident management, root cause analysis, SQL-based diagnostics, monitoring, and coordination with development and infrastructure teams.</p>
-    </section>
-
-    <section class="section tinted">
-      <p class="eyebrow">CORE SKILLS</p>
-      <h2>Tools &amp; technologies</h2>
-      <div class="skills">
-        <span>Oracle FLEXCUBE</span><span>SQL</span><span>Oracle Database</span>
-        <span>Linux (RHEL/Ubuntu)</span><span>AppDynamics</span><span>JIRA</span>
-        <span>Salesforce</span><span>Confluence</span><span>ITIL</span>
-        <span>Incident Management</span><span>Root Cause Analysis</span><span>L1/L2 Production Support</span>
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>Reliable application support.<br><span>Clear communication. Faster resolution.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="lead">I am a B.Sc. Computer Science graduate from Mumbai University with 4+ years of experience providing L1/L2 production support for Oracle FLEXCUBE, a core foreign exchange and banking application.</p>
+        <p>My work includes incident management, root cause analysis, SQL-based diagnostics, application and server monitoring, Linux log analysis, and coordination with development and infrastructure teams. I focus on timely incident updates, SLA adherence, and maintaining stable business-critical services.</p>
       </div>
     </section>
 
-    <section class="section">
-      <p class="eyebrow">EXPERIENCE</p>
-      <h2>Professional experience</h2>
-      <article class="experience">
-        <div class="experience-top"><h3>Application Support Engineer</h3><span>Mar 2022 – Present</span></div>
-        <p class="muted">Brainworx Infovision</p>
-        <ul>
-          <li>Delivered 24/7 L1 and L2 application support for Oracle FLEXCUBE.</li>
-          <li>Monitored 24 JVMs and server/database performance using AppDynamics.</li>
-          <li>Managed incidents from detection and triage through root cause analysis and permanent resolution.</li>
-          <li>Tracked support tickets in JIRA and Salesforce with SLA-compliant updates.</li>
-          <li>Investigated FX transaction failures, login errors, and browser compatibility issues across production and UAT.</li>
-          <li>Used SQL for data extraction, validation, and root cause diagnosis.</li>
-          <li>Performed Linux log analysis, backend troubleshooting, daily health checks, and coordinated JVM restarts.</li>
-          <li>Maintained Confluence knowledge base articles for the support team.</li>
+    <section id="skills" class="section section-dark">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">PROFESSIONAL SKILLS</p>
+          <h2>Tools &amp; technologies I work with</h2>
+          <p class="section-subtitle">Core platforms and support skills used in day-to-day production operations.</p>
+        </div>
+        <div class="skill-groups">
+          <article class="skill-card"><div class="skill-icon">01</div><h3>Application Support</h3><div class="chips"><span>Oracle FLEXCUBE</span><span>L1 / L2 Support</span><span>Production &amp; UAT</span><span>FX Transactions</span></div></article>
+          <article class="skill-card"><div class="skill-icon">02</div><h3>Database &amp; Systems</h3><div class="chips"><span>SQL</span><span>Oracle Database</span><span>Linux (RHEL / Ubuntu)</span><span>Windows</span><span>Log Analysis</span></div></article>
+          <article class="skill-card"><div class="skill-icon">03</div><h3>Monitoring &amp; Tools</h3><div class="chips"><span>AppDynamics</span><span>JIRA</span><span>Salesforce</span><span>Confluence</span><span>JVM Monitoring</span></div></article>
+          <article class="skill-card"><div class="skill-icon">04</div><h3>IT Service Management</h3><div class="chips"><span>Incident Management</span><span>Severity 1 Handling</span><span>RCA</span><span>Problem Management</span><span>ITIL</span><span>SLA Management</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">WORK EXPERIENCE</p>
+        <h2>Professional experience</h2>
+      </div>
+      <article class="experience-card">
+        <div class="experience-top">
+          <div><h3>Application Support Engineer</h3><p class="company">Brainworx Infovision</p></div>
+          <span class="date-pill">Mar 2022 – Present</span>
+        </div>
+        <ul class="experience-list">
+          <li>Delivered 24/7 L1 and L2 application support for Oracle FLEXCUBE, a core foreign exchange and banking application.</li>
+          <li>Monitored 24 JVMs and associated server/database performance using AppDynamics, identifying bottlenecks and raising Severity 1 incidents when required.</li>
+          <li>Managed incidents from detection and triage through root cause analysis (RCA) to resolution, coordinating with development and infrastructure teams.</li>
+          <li>Logged, tracked, and resolved support tickets in JIRA and Salesforce, providing SLA-compliant updates and documentation.</li>
+          <li>Diagnosed FX transaction failures, login errors, and browser compatibility issues across production and UAT environments.</li>
+          <li>Used SQL for data extraction, validation, and root cause diagnosis; performed Linux log analysis and backend troubleshooting.</li>
+          <li>Conducted daily application health checks and coordinated JVM restart and recovery procedures with the relevant teams.</li>
+          <li>Created and maintained Confluence knowledge base articles to support repeat-issue resolution and team onboarding.</li>
         </ul>
       </article>
     </section>
 
-    <section class="section tinted">
-      <p class="eyebrow">EDUCATION</p>
-      <h2>Bachelor of Science – Computer Science</h2>
-      <p>Mumbai University, Mumbai | 2018–2021 | CGPA: 6.58</p>
+    <section id="projects" class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">PROJECTS &amp; SUPPORT WORK</p>
+          <h2>Practical banking support experience</h2>
+          <p class="section-subtitle">Examples of application support work handled as part of production and UAT operations.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-number">01 / CORE BANKING</span>
+            <h3>Oracle FLEXCUBE – Banking &amp; FX Support</h3>
+            <p>Supported a core banking and foreign exchange application, investigating transaction failures, login issues, and user-reported application errors across production and UAT.</p>
+            <div class="project-tags"><span>Oracle FLEXCUBE</span><span>SQL</span><span>UAT</span></div>
+          </article>
+          <article class="project-card">
+            <span class="project-number">02 / PRODUCTION OPERATIONS</span>
+            <h3>Application Monitoring &amp; Incident Management</h3>
+            <p>Monitored JVMs and server/database health through AppDynamics, analysed logs, supported Severity 1 incident handling, and coordinated recovery with development and infrastructure teams.</p>
+            <div class="project-tags"><span>AppDynamics</span><span>Linux</span><span>RCA</span><span>JIRA</span></div>
+          </article>
+          <article class="project-card">
+            <span class="project-number">03 / DATA &amp; TROUBLESHOOTING</span>
+            <h3>SQL-Based Transaction Diagnostics</h3>
+            <p>Used SQL queries and backend checks to validate transaction data, investigate reported issues, and share findings with the relevant technical teams.</p>
+            <div class="project-tags"><span>SQL</span><span>Oracle DB</span><span>Log Analysis</span></div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <p class="eyebrow">CONTACT</p>
-      <h2>Let's connect</h2>
-      <p>I'm open to opportunities in Application Support and Production Support.</p>
-      <p><strong>Email:</strong> <a href="mailto:hiteshdudam41@gmail.com">hiteshdudam41@gmail.com</a></p>
-      <p><strong>Phone:</strong> <a href="tel:+918828272223">+91 88282 72223</a></p>
-      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/hitesh-dudam-878412229/" target="_blank" rel="noopener">View LinkedIn profile</a></p>
-      <p><a class="button primary" href="Hitesh-Dudam-Resume.pdf" download>Download My Resume (PDF)</a></p>
+    <section id="education" class="section container education-section">
+      <div class="section-heading">
+        <p class="eyebrow">EDUCATION</p>
+        <h2>Academic background</h2>
+      </div>
+      <div class="education-card">
+        <div><h3>Bachelor of Science – Computer Science</h3><p>Mumbai University, Mumbai, Maharashtra</p></div>
+        <div class="education-meta"><strong>2018 – 2021</strong><span>CGPA: 6.58</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">CONTACT</p>
+          <h2>Let's connect and discuss opportunities.</h2>
+          <p class="contact-copy">Open to opportunities in Application Support and Production Support.</p>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:hiteshdudam41@gmail.com"><small>EMAIL</small><strong>hiteshdudam41@gmail.com</strong></a>
+          <a href="tel:+918828272223"><small>PHONE</small><strong>+91 88282 72223</strong></a>
+          <a href="https://www.linkedin.com/in/hitesh-dudam-878412229/" target="_blank" rel="noopener noreferrer"><small>LINKEDIN</small><strong>View LinkedIn profile ↗</strong></a>
+          <a class="button primary resume-contact" href="Hitesh-Dudam-Resume.pdf" download>Download My Resume (PDF)</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>© <span id="year"></span> Hitesh Dudam. All rights reserved.</footer>
+  <footer class="footer">© <span id="year"></span> Hitesh Dudam. All rights reserved.</footer>
   <script src="script.js"></script>
 </body>
 </html>
