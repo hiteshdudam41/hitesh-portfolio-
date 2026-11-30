@@ -136,3 +136,48 @@ h1 span{color:#78aaff}
   }
 }
 
+/* Fix navigation links */
+.nav-links a,
+.nav-links a:visited {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #78a9ff;
+}
+
+/* Fix experience facts */
+.hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  margin-top: 20px;
+}
+
+.hero-facts > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hero-facts strong {
+  color: #ffffff;
+}
+
+.hero-facts small {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+/* Mobile navigation button */
+.menu-toggle {
+  color: white;
+  background: transparent;
+  border: 1px solid #7185a6;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
